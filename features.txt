@@ -1,0 +1,13 @@
+Basic Setup
+CORS
+Health
+Upload File (PDF, docx)
+Analyse 
+    - file (multipart/ binary)
+    - JD
+
+
+-- could haves
+ Generate Improved Resume based on analyses
+
+
